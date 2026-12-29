@@ -29,3 +29,7 @@ The JSON check file contains the software versions, CPU type, source hashes, num
 - [MultiConIR](https://aclanthology.org/2025.findings-emnlp.726/) case and query CSVs from the [Query-Decompose data release](https://github.com/EIT-NLP/Query-Decompose/tree/9691d35093653de742bebd1856d872fe4d180363).
 
 The suite downloads original resources from their pinned providers and checks their expected length and digest. Original licenses and usage conditions apply. No code from either dataset repository is executed.
+
+## Full-panel output check
+
+For this panel, a complete run has 138 query rows and 68,788 pairs. Check both counts and the digest in the generated JSON file before comparing scores across operating systems.
